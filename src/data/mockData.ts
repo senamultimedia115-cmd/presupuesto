@@ -1,0 +1,81 @@
+import { Transaction, DailyExpense, BudgetSummary } from '../types';
+
+export const BUDGET_SUMMARY: BudgetSummary = {
+  monthlyBudget: 3500000,
+  totalSpent: 2150000,
+  availableBalance: 1350000,
+};
+
+export const RECENT_TRANSACTIONS: Transaction[] = [
+  {
+    id: '1',
+    amount: 85000,
+    category: 'Alimentación',
+    date: '22 de jun',
+    description: 'Cena McDonald\'s',
+    iconName: 'UtensilsCrossed',
+  },
+  {
+    id: '2',
+    amount: 12500,
+    category: 'Transporte',
+    date: '21 de jun',
+    description: 'Pasaje Transmilenio',
+    iconName: 'Bus',
+  },
+  {
+    id: '3',
+    amount: 150000,
+    category: 'Servicios públicos',
+    date: '20 de jun',
+    description: 'Pago Energía Codensa',
+    iconName: 'Zap',
+  },
+  {
+    id: '4',
+    amount: 35000,
+    category: 'Entretenimiento y ocio',
+    date: '19 de jun',
+    description: 'Suscripción Netflix',
+    iconName: 'Film',
+  },
+  {
+    id: '5',
+    amount: 120000,
+    category: 'Ropa y compras personales',
+    date: '18 de jun',
+    description: 'Camiseta Zara',
+    iconName: 'ShoppingBag',
+  },
+];
+
+export const DAILY_EXPENSES: DailyExpense[] = [
+  { day: 1, amount: 45000 },
+  { day: 2, amount: 12000 },
+  { day: 3, amount: 85000 },
+  { day: 4, amount: 32000 },
+  { day: 5, amount: 15000 },
+  { day: 6, amount: 67000 },
+  { day: 7, amount: 120000 },
+  { day: 8, amount: 45000 },
+  { day: 9, amount: 30000 },
+  { day: 10, amount: 95000 },
+  { day: 11, amount: 25000 },
+  { day: 12, amount: 40000 },
+  { day: 13, amount: 150000 },
+  { day: 14, amount: 55000 },
+  { day: 15, amount: 20000 },
+  { day: 16, amount: 80000 },
+  { day: 17, amount: 110000 },
+  { day: 18, amount: 45000 },
+  { day: 19, amount: 35000 },
+  { day: 20, amount: 90000 },
+  { day: 21, amount: 200000 },
+  { day: 22, amount: 60000 },
+  { day: 23, amount: 40000 },
+  { day: 24, amount: 150000 },
+  { day: 25, amount: 85000 },
+  { day: 26, amount: 280000 },
+  { day: 27, amount: 45000 },
+  { day: 28, amount: 125000 },
+];
